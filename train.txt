@@ -1,0 +1,108 @@
+customer_amount|sab se zyada paise kis customer ne diye
+customer_amount|sab se zyada kharidari raqam wala customer
+customer_amount|kis gahak ne sab se zyada rupay kharch kiye
+customer_amount|sabse ziada bill kis ka bana
+customer_amount|paison ke hisab se top customer
+customer_amount|sab se bara kharidar raqam mein kon
+customer_amount|kis ne sab se zyada amount ki shopping ki
+customer_amount|is mahine sab se zyada paise dene wala gahak
+customer_amount|top 3 customer raqam ke hisab se
+customer_amount|kis customer se sab se zyada kamai hui
+customer_amount|sab se mehngi shopping kis ne ki
+customer_amount|highest spending customer kon hai
+customer_visits|sab se zyada dafa kon aaya
+customer_visits|kaun sa customer bar bar aata hai
+customer_visits|sab se zyada chakkar kis gahak ne lagaye
+customer_visits|kis ne sab se zyada martaba kharidari ki
+customer_visits|sabse ziada visit wala customer
+customer_visits|roz aane wala gahak kon hai
+customer_visits|sab se regular customer kon
+customer_visits|is mahine sab se zyada dafa kon aya
+customer_visits|top 3 customer visits ke hisab se
+customer_visits|kon sa banda zyada din dukaan pe aaya
+customer_visits|frequent customer batao
+customer_visits|kis ka aana jana sab se zyada hai
+customer_ambig|sab se acha customer kon hai
+customer_ambig|best customer batao
+customer_ambig|top customer kon tha
+customer_ambig|sab se bara customer
+customer_ambig|number one gahak kon hai
+customer_ambig|is mahine ka best customer
+customer_ambig|sab se khaas gahak
+customer_ambig|top 3 customers dikhao
+customer_ambig|sab se achay gahak kon se hain
+customer_ambig|sabse important customer
+customer_ambig|mera sab se acha grahak
+customer_ambig|is saal ka top customer
+product_qty|sab se zyada konsi cheez biki
+product_qty|quantity ke hisab se top product
+product_qty|kis cheez ke sab se zyada unit bike
+product_qty|sabse ziada ginti mein kya bika
+product_qty|kon sa saman sab se zyada tadad mein gaya
+product_qty|zyada quantity wala product
+product_qty|is mahine sab se zyada kya bika
+product_qty|top 3 cheezein quantity ke hisab se
+product_qty|kis item ke sab se zyada packet nikle
+product_qty|sab se zyada bikne wali cheez
+product_qty|most sold product konsa hai
+product_qty|kya cheez sab se zyada farokht hui
+product_revenue|kis cheez se sab se zyada paise kamaye
+product_revenue|sab se zyada kamai wala product
+product_revenue|raqam ke hisab se top product
+product_revenue|kis saman se sab se zyada rupay aaye
+product_revenue|sabse ziada revenue kis item ka
+product_revenue|kis product ne sab se zyada amount di
+product_revenue|is mahine kis cheez se kamai zyada hui
+product_revenue|top 3 products kamai ke hisab se
+product_revenue|paison mein sab se bari item
+product_revenue|highest revenue product
+product_revenue|kis cheez ki sale raqam sab se zyada
+product_revenue|sab se zyada munafa raqam kis se aayi
+product_ambig|sab se achi product konsi hai
+product_ambig|best product batao
+product_ambig|top item kon sa hai
+product_ambig|sab se kamyab cheez
+product_ambig|number one product
+product_ambig|is mahine ka best saman
+product_ambig|sab se hit cheez
+product_ambig|top 3 products dikhao
+product_ambig|sab se achi cheezein konsi hain
+product_ambig|sabse popular aur achi item
+product_ambig|meri best cheez kya hai
+product_ambig|is saal ka top product
+total_sales|aaj ki total sale kitni hai
+total_sales|is mahine kitni bikri hui
+total_sales|kul sale batao
+total_sales|total kamai kitni hui
+total_sales|pichle mahine ki total raqam
+total_sales|aaj kitne paise aaye
+total_sales|kal ki sale kitni thi
+total_sales|is saal ka total hisab
+total_sales|is hafte kitna karobar hua
+total_sales|sari sales ka jama
+total_sales|total transactions aur raqam
+total_sales|aaj ka hisaab do
+low_stock|konsa stock khatam ho raha hai
+low_stock|kya saman kam reh gaya hai
+low_stock|low stock wali cheezein
+low_stock|kis cheez ka maal mangwana hai
+low_stock|stock mein kami kis ki hai
+low_stock|kya khatam hone wala hai
+low_stock|kam stock dikhao
+low_stock|konsi item dobara order karni hai
+low_stock|godam mein kya kam hai
+low_stock|stock khatam
+low_stock|kaun si cheez thori reh gayi
+low_stock|maal kab mangwana hai aur kis ka
+other|aaj mausam kaisa hai
+other|salam kya hal hai
+other|tum kon ho
+other|mujhe joke sunao
+other|cricket match kon jeeta
+other|khana kya banau
+other|university kab khulegi
+other|mera naam kya hai
+other|ek kahani likho
+other|time kya hua hai
+other|shukria allah hafiz
+other|mobile kharab ho gaya

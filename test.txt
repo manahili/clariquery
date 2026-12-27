@@ -1,0 +1,27 @@
+customer_amount|kis gahak ne is saal sab se zyada paisay lagaye
+customer_amount|raqam mein sabse bara customer kon
+customer_amount|zyada bill wala banda batao
+customer_visits|kon gahak baar baar ata he
+customer_visits|sab se ziyada dafa dukan pe kon aaya
+customer_visits|visits mein number one kon
+customer_ambig|sab se acha gahak batao
+customer_ambig|pichle mahine ka best customer kon
+customer_ambig|top grahak
+product_qty|tadad mein sab se zyada kya nikla
+product_qty|kon si cheez zyada biki is haftay
+product_qty|quantity wise top item
+product_revenue|kis item se zyada rupay aye
+product_revenue|kamai ke lehaz se best product
+product_revenue|sab se zyada paisa kis cheez se bana
+product_ambig|sab se achi cheez konsi rahi
+product_ambig|best item batao
+product_ambig|top saman konsa
+total_sales|ajj kitni sale hui
+total_sales|pichle hafte ka total
+total_sales|is mahine total kitna kamaya
+low_stock|kis cheez ka stock kam he
+low_stock|kya maal khatam ho gaya
+low_stock|order kya karna hai stock ke liye
+other|kal chutti hai kya
+other|mujhe english sikhao
+other|kya haal chaal
